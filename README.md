@@ -59,4 +59,4 @@ En este trabajo, tenemos varios apartados:
   - "viterbi_result__empirical__nca.pkl"
   - "trained__empirical__nca.pkl"
 
-- Si se desea obtener las métricas: Ejecutar `hapt_hsmm_model__metrics.ipynb`, que tarda en ejecutarse también (3 horas y media aprox.) por ejecutar hapt_hsmm_model.py de manera interna.
+- Si se desea obtener las métricas: Ejecutar `hapt_hsmm_model__metrics.ipynb`, que tarda en ejecutarse también (3 horas y media aprox.) por ejecutar `hapt_hsmm_model.py` de manera interna.
