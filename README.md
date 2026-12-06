@@ -35,26 +35,28 @@ En este trabajo, tenemos varios apartados:
     - hapt_scalar_transform.py: archivo para extraer escalares para entrenamiento y prueba a partir de las secuencias de características creadas por `hapt_feature_transform.py`.
 
   - hapt_hsmm_model.ipynb: archivo para sacar los modelos hsmm entrenados con el conjunto de entrenamiento y probados con el conjunto de prueba a partir de las secuencias de escalares creadas por `hapt_scalar_transform.py`.
-  - hapt_hsmm_model__metrics.ipynb: archivo para sacar las métricas de los modelos hsmm entrenados creados por `hapt_hsmm_model.ipynb`.
+  - hapt_hsmm_model.py: archivo `hapt_hsmm_model.ipynb` formato .py.
+  - hapt_hsmm_model__metrics.ipynb: archivo para sacar las métricas de los modelos hsmm entrenados creados por hapt_hsmm_model.
 
 
 # Pasos a seguir para la ejecución:
-En dataset:
-Ejecutar hapt_raw_transform.py
-Al ejecutar, se dará como resultado el archivo "".
+## En el repositorio principal:
+- Si se desea obtener únicamente los modelos entrenados y los resultados de Viterbi: Ejecutar `hapt_hsmm_model.ipynb`, que de manera interna, ejecuta `hapt_raw_transform.py`, `hapt_feature_transform.py` (que crea los archivos "archivo_secuencias_transformed.npz" y "archivo_secuencias_feature.npz") y `hapt_scalar_transform.py` (que crea los archivos "archivo_secuencias_scalar_lda.pkl" y "archivo_secuencias_scalar_nca.pkl", siendo el que tarda en ejecutarse (3 horas aprox.)). Al ejectuar, se obtiene como resultado los archivos:
+  - "viterbi_result__gamma__lda.pkl"
+  - "trained__gamma__lda.pkl"
+  - "viterbi_result__negative_binomial__lda.pkl"
+  - "trained__negative_binomial__lda.pkl"
+  - "viterbi_result__poisson__lda.pkl"
+  - "trained__poisson__lda.pkl"
+  - "viterbi_result__empirical__lda.pkl"
+  - "trained__empirical__lda.pkl"
+  - "viterbi_result__gamma__nca.pkl"
+  - "trained__gamma__nca.pkl"
+  - "viterbi_result__negative_binomial__nca.pkl"
+  - "trained__negative_binomial__nca.pkl"
+  - "viterbi_result__poisson__nca.pkl"
+  - "trained__poisson__nca.pkl"
+  - "viterbi_result__empirical__nca.pkl"
+  - "trained__empirical__nca.pkl"
 
-Ejecutar hapt_feature_transform.py
-
-
-Ejecutar hapt_scalar_transform.py
-
-Se sacan los archivos a la carpeta.
-
-Ejecutar hapt_hsmm_model.ipynb
-
-
-
-
-
-
-
+- Si se desea obtener las métricas: Ejecutar `hapt_hsmm_model__metrics.ipynb`, que tarda en ejecutarse también (3 horas y media aprox.) por ejecutar hapt_hsmm_model.py de manera interna.
